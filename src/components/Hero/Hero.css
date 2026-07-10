@@ -1,0 +1,309 @@
+.hero {
+  padding: 70px 0 100px;
+}
+
+/* ===========================
+   Layout
+=========================== */
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* ===========================
+   Badge
+=========================== */
+
+.hero-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 8px 18px;
+
+  border: 1px solid var(--border);
+  border-radius: 999px;
+
+  background: white;
+
+  box-shadow: var(--shadow-sm);
+
+  margin-bottom: 32px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+
+  background: #22c55e;
+}
+
+.hero-badge span:last-child {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* ===========================
+   Title
+=========================== */
+
+.hero-title {
+  max-width: 650px;
+
+  font-size: 4.4rem;
+
+  line-height: 1.05;
+
+  letter-spacing: -3px;
+
+  font-weight: 800;
+
+  color: var(--text);
+
+  text-align: left;
+}
+
+/* ===========================
+   Description
+=========================== */
+
+.hero-description {
+  margin-top: 28px;
+
+  max-width: 620px;
+
+  font-size: 1.25rem;
+
+  line-height: 1.75;
+
+  color: var(--text-muted);
+
+  text-align: left;
+}
+
+/* ===========================
+   Stats
+=========================== */
+
+.hero-stats {
+  margin-top: 40px;
+
+  display: flex;
+  align-items: center;
+
+  background: white;
+
+  border: 1px solid var(--border);
+
+  border-radius: 20px;
+
+  padding: 18px 26px;
+
+  box-shadow: var(--shadow-md);
+}
+
+.hero-stat {
+  min-width: 170px;
+
+  text-align: center;
+}
+
+.hero-stat h3 {
+  font-size: 2rem;
+
+  font-weight: 800;
+
+  color: var(--text);
+
+  margin-bottom: 5px;
+}
+
+.hero-stat p {
+  font-size: 0.95rem;
+
+  color: var(--text-muted);
+}
+
+.hero-divider {
+  width: 1px;
+
+  height: 46px;
+
+  background: var(--border);
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.hero-btn {
+  margin-top: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 18px 34px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+
+  box-shadow: var(--shadow-md);
+}
+
+.hero-btn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-3px);
+}
+
+/* ===========================
+   Animation
+=========================== */
+
+@keyframes float {
+  0% {
+    transform: translateY(20px);
+  }
+
+  50% {
+    transform: translateY(0px);
+  }
+
+  100% {
+    transform: translateY(20px);
+  }
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 1100px) {
+  .hero-container {
+    gap: 40px;
+  }
+
+  .hero-title {
+    font-size: 3.8rem;
+  }
+
+  .hero-image img {
+    max-width: 500px;
+  }
+
+  .hero-stat {
+    min-width: 145px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 60px 0 80px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-title {
+    max-width: 100%;
+    font-size: 3.2rem;
+    text-align: center;
+  }
+
+  .hero-description {
+    text-align: center;
+    max-width: 650px;
+  }
+
+  .hero-stats {
+    align-self: center;
+  }
+
+  .hero-image {
+    order: -1;
+  }
+
+  .hero-image img {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero-title {
+    font-size: 2.6rem;
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 1.05rem;
+  }
+
+  .hero-stats {
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  .hero-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .hero-stat {
+    min-width: unset;
+  }
+
+  .hero-btn {
+    width: 100%;
+  }
+
+  .hero-image img {
+    max-width: 320px;
+  }
+}
